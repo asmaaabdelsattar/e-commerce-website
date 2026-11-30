@@ -1,0 +1,39 @@
+body {
+  min-height: 100vh;
+  margin: 0;
+}
+.product-details {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding: 40px;
+  margin: 24px auto;
+}
+
+.product-details img {
+  width: min(100%, 400px);
+  height: 320px;
+  object-fit: contain;
+}
+
+.product-details h1,
+.product-details h2 {
+  color: #000;
+  margin: 0 0 10px;
+}
+
+.product-details p,
+.product-details span {
+  color: #444;
+  line-height: 1.6;
+  margin: 0 0 8px;
+}
+
+@media (max-width: 650px) {
+  .product-details {
+    flex-direction: column;
+    gap: 24px;
+    padding: 10px;
+    margin: 8px auto;
+  }
+}

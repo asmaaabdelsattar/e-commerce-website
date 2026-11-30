@@ -1,0 +1,115 @@
+.cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+    padding: 20px;
+}
+.cards a{
+    text-decoration: none;
+}
+.single-card{
+    background-color: #EEEEEE;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    gap: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+.single-card:hover{
+    transform: translate(-8px);
+}
+.single-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 6px;
+}
+.single-card h2{
+    color: darkblue;
+    
+}
+.single-card p{
+    text-align: center;
+    color: black;
+}
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  padding: 20px;
+}
+
+.pagination button {
+  width: 37px;
+  height: 37px;
+  border: 0;
+  border-radius: 11px;
+  background: #bfd0f5;
+  color: #24334f;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #a9bff0;
+}
+
+.pagination button.active {
+  background: #8099c9;
+  color: white;
+  box-shadow: 0 3px 7px #00000024;
+}
+
+.pagination button:disabled {
+  background: #e9ecef;
+  color: #aeb6c0;
+  cursor: not-allowed;
+}
+
+.products-toolbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  padding: 20px;
+}
+
+.category-control,
+.sort-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: black;
+}
+
+.category-control select,
+.sort-control select {
+  padding: 9px 12px;
+  border: 1px solid #bfd0f5;
+  border-radius: 8px;
+  background-color: white;
+  color: rgb(112, 112, 112);
+  font: inherit;
+  cursor: pointer;
+}
+
+.category-control select:focus,
+.sort-control select:focus {
+  outline: 2px solid #8099c9;
+  outline-offset: 2px;
+}
+
+@media (max-width: 520px) {
+  .products-toolbar {
+    justify-content: center;
+  }
+}

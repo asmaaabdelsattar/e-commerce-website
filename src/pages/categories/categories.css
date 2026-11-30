@@ -1,0 +1,94 @@
+.categories-page {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.categories-sidebar {
+  align-self: start;
+  padding: 18px;
+  border: 1px solid #d4d7e0;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.categories-sidebar h2 {
+  margin: 0 0 14px;
+  color: darkblue;
+}
+
+.categories-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.categories-sidebar button {
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #505767;
+  text-align: left;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+
+.categories-sidebar button:hover,
+.categories-sidebar button.selected {
+  background: #e8eefb;
+  color: darkblue;
+}
+
+.category-products {
+  min-width: 0;
+}
+
+.category-products > h1 {
+  margin: 4px 20px 16px;
+  color: #1d2433;
+  text-transform: capitalize;
+}
+
+.product-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 20px;
+}
+
+.pagination button {
+  min-width: 37px;
+  height: 37px;
+  border: 0;
+  border-radius: 10px;
+  background: #bfd0f5;
+  color: #24334f;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background: #8099c9;
+  color: white;
+}
+
+@media (max-width: 760px) {
+  .categories-page {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .categories-sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}

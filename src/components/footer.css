@@ -1,0 +1,55 @@
+body{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+.footer{
+    background-color: rgb(226, 236, 250);
+    padding: 15px 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+.footer h3{
+color: rgb(0, 0, 107);
+padding: 10px;
+}
+
+.links{
+    margin: 15px;
+}
+.links a{
+    color: black;
+    text-decoration: none;
+    margin-left: 10px;
+}
+.links a:hover{
+    color: darkgray;
+    cursor: pointer;
+}
+.logos{
+    margin-bottom: 15px;
+}
+.logos a{
+    color: black;
+    margin-left: 10px;
+}
+.logos a:hover{
+    color: darkgray;
+    cursor: pointer;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  margin: 0;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
